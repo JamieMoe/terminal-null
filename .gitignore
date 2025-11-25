@@ -1,0 +1,79 @@
+# Sensitive files
+*.env
+*.env.local
+*.env.*.local
+.envrc
+secrets.json
+*.key
+*.pem
+
+# Cursor rules
+.cursor/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build artifacts
+artifacts/
+build/
+dist/
+out/
+.cache/
+coverage/
+types/
+deployments/
+fhevmTemp/
+.next/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+coverage.json
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+
+# Lock files (keep package-lock.json, ignore others)
+pnpm-lock.yaml
+yarn.lock
+
+# Hardhat
+cache/
+solcInputs/
+
+# Vercel
+.vercel
+
