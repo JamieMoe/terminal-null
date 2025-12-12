@@ -1,0 +1,14 @@
+{
+  "buildCommand": "npm run check:static && npm run build",
+  "outputDirectory": "out",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "out"
+      }
+    }
+  ]
+}
+
